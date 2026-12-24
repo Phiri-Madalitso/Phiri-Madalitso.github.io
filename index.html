@@ -138,7 +138,7 @@
       #hero { align-items: flex-end; padding: 6rem 0 3rem; }
     }
     .eyebrow { font-family: var(--font-brand); font-weight: 500; font-size: .78rem; letter-spacing: .2em; text-transform: uppercase; color: var(--accent-soft); margin: 0 0 1rem; }
-    .hero-title { font-family: var(--font-brand); font-weight: 700; letter-spacing: .05em; color: #fff; font-size: clamp(2.2rem, 6.5vw, 3.8rem); margin: 0 0 1.2rem; }
+    .hero-title { font-family: var(--font-brand); font-weight: 700; letter-spacing: .05em; color: #fff; font-size: clamp(2.2rem, 6.5vw, 3.8rem); margin: 0 0 2rem; }
     .hero-lead { color: rgba(255,255,255,.78); font-size: 1.15rem; max-width: 30rem; margin: 0 0 2.2rem; }
     .hero-cta { display: flex; flex-wrap: wrap; gap: 1rem; }
 
@@ -175,6 +175,7 @@
 
     /* Projects */
     .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+    .projects .card:last-child:nth-child(odd) { grid-column: 1 / -1; }
     @media (max-width: 720px) { .projects { grid-template-columns: 1fr; } }
     .more-wrap { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
     .more-list { margin: 1.5rem 0 0; padding: 0; list-style: none; border: 2px solid var(--ink); border-radius: .9rem; background: var(--card); overflow: hidden; }
@@ -445,7 +446,6 @@
         <div>
           <p class="eyebrow">Problem solver · Always learning</p>
           <h1 class="hero-title">Madalitso Skjelnes</h1>
-          <p class="hero-lead">I solve problems and learn whatever it takes. My strongest skill is full-stack development, but I'm curious about much more. Currently IT intern at Nkom.</p>
           <div class="hero-cta">
             <a href="#projects" class="btn">See my projects</a>
             <a href="#cta" class="btn btn-ghost">Get in touch</a>
@@ -465,7 +465,7 @@
           <p>I'm a problem solver who loves delivering real results that people actually use. I enjoy working with others, and I'm always learning, because the best opportunities are often the ones I didn't know I wanted.</p>
           <ul class="facts">
             <li><b>Strongest</b><span>Full-stack development</span></li>
-            <li><b>Now</b><span>IT intern, Nkom</span></li>
+            <li><b>Next</b><span>Bachelor project, spring 2027</span></li>
             <li><b>Studying</b><span>BSc, University of Agder</span></li>
           </ul>
           <details class="more-about">
@@ -523,6 +523,12 @@
             <div class="card-actions"><button type="button" class="btn btn-dark demo-btn" data-demo="aviation">Try demo</button><a class="go card-link" href="https://github.com/noanor/kart-oppgave">View source →</a></div>
           </article>
           <article class="card" data-reveal>
+            <div class="meta">2025 · Data science · IS-216</div>
+            <h3>H&amp;M Customer Analytics</h3>
+            <p>KNIME workflows for data preparation, k-means customer segmentation and churn prediction, with a Power BI dashboard for the CEO.</p>
+            <a class="go card-link" href="https://github.com/Phiri-Madalitso/IS216-Group14-HM-Analytics">View source →</a>
+          </article>
+          <article class="card" data-reveal>
             <div class="meta">2026 · Independent</div>
             <h3>Golden Emerald Guest House</h3>
             <p>A full website for a guest house in Zambia, built end to end.</p>
@@ -535,6 +541,18 @@
             <div class="card-actions"><button type="button" class="btn btn-dark demo-btn" data-demo="carecard">Try demo</button><a class="go card-link" href="https://github.com/Phiri-Madalitso/CareCard">View source →</a></div>
           </article>
           <article class="card" data-reveal>
+            <div class="meta">2026 · Independent</div>
+            <h3>One Gunner Carwash</h3>
+            <p>Website for a car wash startup in Lusaka</p>
+            <div class="card-actions"><a class="go live-link" href="https://onegunnercarwash.com/" target="_blank" rel="noopener">Open live site →</a><a class="go card-link" href="https://github.com/Phiri-Madalitso/One-Gunner-Executive-Carwash">View source →</a></div>
+          </article>
+          <article class="card" data-reveal>
+            <div class="meta">2026 · Independent</div>
+            <h3>Nikolai Hansli</h3>
+            <p>Portfolio website for a jazz pianist and composer</p>
+            <div class="card-actions"><a class="go live-link" href="https://nikolaihansli.com/" target="_blank" rel="noopener">Open live site →</a><a class="go card-link" href="https://github.com/Phiri-Madalitso/Nikolai-Handsli-Pianist">View source →</a></div>
+          </article>
+          <article class="card" data-reveal>
             <div class="meta">2026 · Practicum</div>
             <h3>Nkom Practicum</h3>
             <p>Report, diary and presentation from my internship at Nkom.</p>
@@ -543,20 +561,8 @@
         </div>
 
         <div class="more-wrap" data-reveal>
-          <button class="btn btn-dark toggle-btn" data-noi18n data-more="Show more projects" data-less="Show fewer projects" data-target="#more-list" type="button" aria-expanded="false" aria-controls="more-list">Show more projects</button>
           <a href="https://github.com/Phiri-Madalitso?tab=repositories"><b>All on GitHub →</b></a>
         </div>
-        <ul class="more-list" id="more-list" hidden>
-          <li><div><strong>EitherWay 3D</strong> <span>Interactive 3D web experience for a clothing brand</span></div></li>
-          <li><div><strong>One Gunner Carwash</strong> <span>Website for a car wash startup in Lusaka</span></div><div style="display:flex;gap:1rem;white-space:nowrap"><a href="https://onegunnercarwash.com/" target="_blank" rel="noopener">Open live site →</a><a href="https://github.com/Phiri-Madalitso/One-Gunner-Executive-Carwash">Source →</a></div></li>
-          <li><div><strong>Nikolai Hansli</strong> <span>Portfolio website for a jazz pianist and composer</span></div><div style="display:flex;gap:1rem;white-space:nowrap"><a href="https://nikolaihansli.com/" target="_blank" rel="noopener">Open live site →</a><a href="https://github.com/Phiri-Madalitso/Nikolai-Handsli-Pianist">Source →</a></div></li>
-          <li><div><strong>FILLR</strong> <span>Live status of empty soap and paper stations at a gym</span></div><a href="https://github.com/Phiri-Madalitso/FILLR">Source →</a></li>
-          <li><div><strong>LongDistance</strong> <span>Date planner for long-distance couples</span></div><a href="https://github.com/Phiri-Madalitso/LongDistance">Source →</a></li>
-          <li><div><strong>Student Work Application</strong> <span>Connects students and businesses</span></div><a href="https://github.com/Phiri-Madalitso/Student-Work-Application">Source →</a></li>
-          <li><div><strong>Roadtrip Norway</strong> <span>Survey analysis and design choices for a road trip service (IS-219)</span></div><a href="https://github.com/noanor/Roadtrip-Norway">Source →</a></li>
-          <li><div><strong>H&amp;M Customer Analytics</strong> <span>KNIME segmentation, churn prediction and Power BI dashboard (IS-216)</span></div><a href="https://github.com/Phiri-Madalitso/IS216-Group14-HM-Analytics">Source →</a></li>
-          <li><div><strong>PingPongKing</strong> <span>Match history and scoreboard</span></div><a href="https://github.com/Phiri-Madalitso/PingPongKing-Application">Source →</a></li>
-        </ul>
       </div>
     </section>
 
@@ -629,7 +635,6 @@
         "About": "Om meg", "Projects": "Prosjekter", "Experience": "Erfaring", "Contact": "Kontakt",
         "Skip to main content": "Hopp til hovedinnhold", "Loading portfolio": "Laster inn portefølje",
         "Full-stack developer": "Fullstack-utvikler",
-        "I solve problems and learn whatever it takes. My strongest skill is full-stack development, but I'm curious about much more. Currently IT intern at Nkom.": "Jeg er fullstack-utvikler og bygger sikre webapplikasjoner med C# og ASP.NET Core. Student ved Universitetet i Agder og IT-praktikant hos Nkom.",
         "See my projects": "Se prosjektene mine", "Get in touch": "Ta kontakt",
         "At work as an IT intern at Nkom": "På jobb som IT-praktikant hos Nkom",
         "I'm a full-stack developer and third-year IT student. I build the whole product, from database and backend to interface, with security in mind. I like systems that are simple to use and hard to break.": "Jeg er fullstack-utvikler og tredjeårsstudent i IT. Jeg bygger hele produktet, fra database og backend til brukergrensesnitt, med sikkerhet i tankene. Jeg liker systemer som er enkle å bruke og vanskelige å knekke.",
@@ -638,13 +643,11 @@
         "Git, Docker, Linux, Azure, AI assistants": "Git, Docker, Linux, Azure, KI-assistenter",
         "Working with AI": "Å jobbe med KI",
         "I use AI as a sparring partner and a learning tool: to test ideas, understand new concepts faster and review my code so it ends up cleaner. I stay in charge of the decisions and make sure I understand everything I ship.": "Jeg bruker KI som sparringspartner og læringsverktøy: for å teste ideer, forstå nye konsepter raskere og gå gjennom koden min slik at den blir renere. Jeg tar selv beslutningene og sørger for å forstå alt jeg leverer.",
-        "I solve problems and learn whatever it takes. My strongest skill is full-stack development, but I'm curious about much more. Currently IT intern at Nkom.": "Jeg løser problemer og lærer det som skal til. Min sterkeste ferdighet er fullstack-utvikling, men jeg er nysgjerrig på mye mer. Akkurat nå IT-praktikant hos Nkom.",
         "Strongest": "Sterkest", "Full-stack development": "Fullstack-utvikling",
         "Curious about": "Nysgjerrig på", "Security, AI, 3D and whatever comes next": "Sikkerhet, 3D og det som kommer videre",
         "Full-stack development · my strongest skill": "Fullstack-utvikling · min sterkeste ferdighet",
         "Building complete web applications, from database and backend to the interface people use.": "Bygger komplette webapplikasjoner, fra database og backend til grensesnittet folk bruker.",
         "Problem solver · Always learning": "Problemløser · Lærevillig",
-        "I solve problems and learn whatever it takes. My strongest skill is full-stack development, but I'm curious about much more. Currently IT intern at Nkom.": "Jeg løser problemer og lærer det som skal til. Det siste har vært sikre webapplikasjoner med C# og ASP.NET Core. Akkurat nå IT-praktikant hos Nkom.",
         "I'm a problem solver who loves delivering real results that people actually use. I enjoy working with others, and I'm always learning, because the best opportunities are often the ones I didn't know I wanted.": "Jeg er en problemløser som elsker å levere ekte resultater som folk faktisk bruker. Jeg liker å jobbe sammen med andre, og jeg lærer hele tiden, for de beste mulighetene er ofte de jeg ikke visste jeg ville ha.",
         "Strengths": "Styrker", "Problem solving, learning fast": "Problemløsning, lærer raskt",
         "What I work with": "Det jeg jobber med",
@@ -666,14 +669,13 @@
         "Explaining code and concepts to others, as a teaching assistant and student mentor.": "Forklarer kode og begreper til andre, som læringsassistent og studentmentor.",
         "I take responsibility and lead by example. I led backend and security on the aviation registry, guide first-year students, and represented my class on the student council.": "Jeg tar ansvar og går foran som et godt eksempel. Jeg ledet backend og sikkerhet på luftfartshinderregisteret, veileder førsteårsstudenter og representerte klassen min i studentrådet.",
         "Fluent in five languages and comfortable working across cultures.": "Flytende i fem språk og trygg på å jobbe på tvers av kulturer.", "Aviation Obstacle Registry": "Luftfartshinderregister", "SQL, PostgreSQL, MariaDB, migrations": "SQL, PostgreSQL, MariaDB, migrasjoner",
-        "I solve problems and learn whatever it takes. My strongest skill is full-stack development, but I'm curious about much more. Currently IT intern at Nkom.": "Jeg bygger sikre webapplikasjoner med C# og ASP.NET Core. Akkurat nå IT-praktikant hos Nkom.",
         "I'm a full-stack developer and IT student. I build the whole product, from database to interface, and I like systems that are simple to use and hard to break.": "Jeg er fullstack-utvikler og IT-student. Jeg bygger hele produktet, fra database til brukergrensesnitt, og liker systemer som er enkle å bruke og vanskelige å knekke.",
         "More about me": "Mer om meg", "Based in": "Bor i",
         "Web app for reporting aviation obstacles. I built the backend, security and the pilot map.": "Webapp for rapportering av luftfartshindre. Jeg bygde backend, sikkerhet og kartet for piloter.",
         "A full website for a guest house in Zambia, built end to end.": "Et komplett nettsted for et gjestehus i Zambia, bygget fra bunnen av.",
         "A digital meal and care card app for nursing homes.": "En digital mat- og omsorgskort-app for sykehjem.",
         "Report, diary and presentation from my internship at Nkom.": "Rapport, dagbok og presentasjon fra praksisen min hos Nkom.",
-        "Show all experience": "Vis all erfaring", "Show less": "Vis mindre", "Now": "Nå", "IT intern, Nkom": "IT-praktikant, Nkom",
+        "Show all experience": "Vis all erfaring", "Show less": "Vis mindre", "Next": "Neste", "Bachelor project, spring 2027": "Bacheloroppgave, våren 2027",
         "Studying": "Studerer", "BSc, University of Agder": "Bachelor, Universitetet i Agder",
         "Languages": "Språk", "Norwegian, English, Spanish, Nyanja, Bemba": "Norsk, engelsk, spansk, nyanja, bemba",
         "Selected projects": "Utvalgte prosjekter", "Shared 1st place": "Delt 1. plass",
@@ -685,15 +687,10 @@
         "Healthcare": "Helse", "Norwegian": "Norsk",
         "View source →": "Se kildekode →", "Open live site →": "Åpne nettsiden →", "Open the real website": "Åpne den ekte nettsiden", "Source →": "Kildekode →", "All on GitHub →": "Alle på GitHub →",
         "Show more projects": "Vis flere prosjekter", "Show fewer projects": "Vis færre prosjekter",
-        "Interactive 3D web experience for a clothing brand": "Interaktiv 3D-opplevelse på nett for et klesmerke",
         "Website for a car wash startup in Lusaka": "Nettsted for en bilvask-oppstart i Lusaka",
         "Portfolio website for a jazz pianist and composer": "Porteføljenettsted for en jazzpianist og komponist",
-        "Live status of empty soap and paper stations at a gym": "Live status på tomme såpe- og papirstasjoner på et treningssenter",
-        "Date planner for long-distance couples": "Datoplanlegger for par i langdistanseforhold",
-        "Connects students and businesses": "Kobler studenter og bedrifter",
-        "Match history and scoreboard": "Kamphistorikk og resultattavle",
-        "Survey analysis and design choices for a road trip service (IS-219)": "Spørreundersøkelse og designvalg for en roadtrip-tjeneste (IS-219)",
-        "KNIME segmentation, churn prediction and Power BI dashboard (IS-216)": "KNIME-segmentering, churn-prediksjon og Power BI-dashbord (IS-216)",
+        "KNIME workflows for data preparation, k-means customer segmentation and churn prediction, with a Power BI dashboard for the CEO.": "KNIME-arbeidsflyter for dataforberedelse, k-means kundesegmentering og churn-prediksjon, med et Power BI-dashbord for administrerende direktør.",
+        "2025 · Data science · IS-216": "2025 · Datavitenskap · IS-216",
         "IT Intern": "IT-praktikant", "Norwegian Communications Authority (Nkom)": "Nasjonal kommunikasjonsmyndighet (Nkom)",
         "Teaching Assistant, Programming": "Læringsassistent, programmering", "University of Agder": "Universitetet i Agder",
         "Student Mentor": "Studentmentor", "IT Support": "IT-support", "Student Council Representative": "Studentrådsrepresentant",
